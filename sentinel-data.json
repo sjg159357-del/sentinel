@@ -15,8 +15,8 @@
     "last_real_time": "2026-12-04T19:34:05.742231",
     "last_trends_update": "2026-12-04",
     "last_bizjet_update": "2026-12-04",
-    "bizjet_total_flying": 169,
-    "bizjet_cache_size": 205281,
+    "bizjet_total_flying": 1078,
+    "bizjet_cache_size": 205356,
     "last_elite_update": "2026-11-29"
   },
   "pp_rates": [
@@ -1265,24 +1265,19 @@
   ],
   "trends": {
     "KR": {
-      "sell": 3.3,
-      "buy": 17.3,
-      "flee": 2.2,
-      "bank": 3.9,
+      "flee": 1.0,
+      "bank": 3.2,
       "updated": "2026-12-04"
     },
     "JP": {
-      "sell": 27.6,
-      "buy": 48.9,
-      "flee": 27.7,
-      "bank": 21.0,
+      "sell": 28.2,
+      "flee": 28.4,
       "updated": "2026-12-04"
     },
     "IN": {
-      "sell": 17.8,
-      "buy": 15.0,
-      "flee": 3.3,
-      "bank": 14.2,
+      "buy": 14.2,
+      "flee": 2.1,
+      "bank": 15.9,
       "updated": "2026-12-04"
     },
     "VN": {
@@ -1333,7 +1328,7 @@
       "updated": "2026-12-04"
     },
     "GH": {
-      "buy": 1.1,
+      "buy": 1.8,
       "updated": "2026-12-04"
     },
     "ZA": {
@@ -206664,127 +206659,202 @@
     "04a12a": "UNKNOWN",
     "33fc37": "UNKNOWN",
     "894700": "UNKNOWN",
-    "348201": "UNKNOWN"
+    "348201": "UNKNOWN",
+    "c2b0ad": "TEX2",
+    "47863f": "AA5",
+    "e49ccb": "UNKNOWN",
+    "e49d8f": "UNKNOWN",
+    "a9b2d5": "UNKNOWN",
+    "4bd961": "UNKNOWN",
+    "781bff": "A20N",
+    "a46787": "C172",
+    "ae6812": "UNKNOWN",
+    "a88db9": "UNKNOWN",
+    "af83f2": "UNKNOWN",
+    "af83dd": "UNKNOWN",
+    "ae63c9": "UNKNOWN",
+    "a71547": "P28R",
+    "a701e1": "P28R",
+    "e49fa3": "UNKNOWN",
+    "ae099d": "UNKNOWN",
+    "a99643": "UNKNOWN",
+    "416a92": "UNKNOWN",
+    "a120f1": "C172",
+    "a3b0e5": "DHC6",
+    "a2ec7d": "TBM9",
+    "48e9d3": "UNKNOWN",
+    "a92c0d": "AC90",
+    "a67c85": "H60",
+    "ab31af": "UNKNOWN",
+    "a397dc": "UNKNOWN",
+    "acdd07": "UNKNOWN",
+    "a001ad": "C195",
+    "a98579": "UNKNOWN",
+    "a65a88": "C150",
+    "aa69eb": "UNKNOWN",
+    "344ec7": "UNKNOWN",
+    "a64197": "UNKNOWN",
+    "a22f27": "UNKNOWN",
+    "a7e9c2": "PA34",
+    "ad2a49": "UNKNOWN",
+    "a7c3cb": "C210",
+    "a7c3c9": "H25B",
+    "0b2059": "UNKNOWN",
+    "ab7522": "H500",
+    "0a01e5": "UNKNOWN",
+    "a40047": "B429",
+    "a2d35d": "UNKNOWN",
+    "ae6cb8": "H64",
+    "496258": "UNKNOWN",
+    "a5bbb9": "UNKNOWN",
+    "acb0e1": "P46T",
+    "a1b984": "T210",
+    "ab55cd": "C150",
+    "a55b23": "C421",
+    "e49683": "P46T",
+    "a285d4": "UNKNOWN",
+    "ab0fa0": "C172",
+    "a285d7": "UNKNOWN",
+    "aa46ea": "UNKNOWN",
+    "c003cc": "UNKNOWN",
+    "40a016": "UNKNOWN",
+    "a4eea9": "P28A",
+    "47073f": "UNKNOWN",
+    "ae567a": "UNKNOWN",
+    "c00274": "CL65",
+    "a0601e": "UNKNOWN",
+    "a7f314": "UNKNOWN",
+    "aa0b2f": "T6",
+    "a2091d": "UNKNOWN",
+    "aa9a75": "C150",
+    "adad07": "UNKNOWN",
+    "acf785": "UNKNOWN",
+    "ae1121": "TEX2",
+    "a7f738": "UNKNOWN",
+    "a6d6e9": "C210",
+    "a5ec5d": "UNKNOWN",
+    "408416": "UNKNOWN",
+    "4caa25": "UNKNOWN"
   },
   "bizjet": {
-    "BR": {
-      "count": 7,
-      "index": 13,
+    "US": {
+      "count": 988,
+      "index": 100,
       "updated": "2026-12-04"
     },
-    "ES": {
-      "count": 4,
-      "index": 7,
+    "CA": {
+      "count": 36,
+      "index": 4,
       "updated": "2026-12-04"
     },
     "AT": {
-      "count": 7,
-      "index": 13,
+      "count": 1,
+      "index": 0,
       "updated": "2026-12-04"
     },
-    "IN": {
-      "count": 2,
-      "index": 4,
+    "ES": {
+      "count": 3,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "ZA": {
       "count": 4,
-      "index": 7,
+      "index": 0,
       "updated": "2026-12-04"
     },
-    "US": {
-      "count": 54,
-      "index": 100,
+    "DE": {
+      "count": 6,
+      "index": 1,
+      "updated": "2026-12-04"
+    },
+    "AR": {
+      "count": 3,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "MA": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "LU": {
+      "count": 2,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "MY": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "RO": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "TR": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "BR": {
+      "count": 5,
+      "index": 1,
+      "updated": "2026-12-04"
+    },
+    "MX": {
+      "count": 5,
+      "index": 1,
       "updated": "2026-12-04"
     },
     "CH": {
       "count": 1,
-      "index": 2,
-      "updated": "2026-12-04"
-    },
-    "DE": {
-      "count": 21,
-      "index": 39,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "PT": {
-      "count": 17,
-      "index": 31,
-      "updated": "2026-12-04"
-    },
-    "MA": {
       "count": 2,
-      "index": 4,
+      "index": 0,
       "updated": "2026-12-04"
     },
-    "LU": {
-      "count": 4,
-      "index": 7,
-      "updated": "2026-12-04"
-    },
-    "TR": {
+    "AU": {
       "count": 2,
-      "index": 4,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "GB": {
-      "count": 9,
-      "index": 17,
+      "count": 3,
+      "index": 0,
       "updated": "2026-12-04"
     },
-    "CA": {
-      "count": 4,
-      "index": 7,
+    "VE": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-04"
+    },
+    "BE": {
+      "count": 1,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "PL": {
-      "count": 6,
-      "index": 11,
-      "updated": "2026-12-04"
-    },
-    "AR": {
-      "count": 1,
-      "index": 2,
-      "updated": "2026-12-04"
-    },
-    "SE": {
-      "count": 1,
-      "index": 2,
+      "count": 3,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "FR": {
       "count": 2,
-      "index": 4,
+      "index": 0,
       "updated": "2026-12-04"
     },
-    "JP": {
-      "count": 3,
-      "index": 6,
-      "updated": "2026-12-04"
-    },
-    "IT": {
-      "count": 5,
-      "index": 9,
+    "CL": {
+      "count": 1,
+      "index": 0,
       "updated": "2026-12-04"
     },
     "MT": {
-      "count": 10,
-      "index": 19,
-      "updated": "2026-12-04"
-    },
-    "IE": {
-      "count": 1,
-      "index": 2,
-      "updated": "2026-12-04"
-    },
-    "AU": {
-      "count": 1,
-      "index": 2,
-      "updated": "2026-12-04"
-    },
-    "SA": {
-      "count": 1,
-      "index": 2,
+      "count": 5,
+      "index": 1,
       "updated": "2026-12-04"
     }
   },
