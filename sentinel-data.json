@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "source": "GitHub Actions Auto-Update",
     "note": "annual.citizen 제거 — WB 순이민 데이터 오해석 버그 수정",
     "last_annual_update": "2026-05-16",
@@ -13,10 +13,10 @@
       "citizen": "World Bank: Net migration (SM.POP.NETM), indexed 0-100"
     },
     "last_real_time": "2026-12-16T02:09:01.035553",
-    "last_trends_update": "2026-12-15",
-    "last_bizjet_update": "2026-12-15",
-    "bizjet_total_flying": 975,
-    "bizjet_cache_size": 206727,
+    "last_trends_update": "2026-12-16",
+    "last_bizjet_update": "2026-12-16",
+    "bizjet_total_flying": 479,
+    "bizjet_cache_size": 206747,
     "last_elite_update": "2026-12-13"
   },
   "pp_rates": [
@@ -24,7 +24,7 @@
       "id": "IR",
       "pp": 1700,
       "source": "bonbast.com",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "SY",
@@ -36,25 +36,25 @@
       "id": "VE",
       "pp": 45,
       "source": "monitordolarve.com",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "AR",
       "pp": 15,
       "source": "ambito.com",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "NG",
       "pp": 12,
       "source": "abokiforex.app",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "LB",
       "pp": 5,
       "source": "lirarate.org",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "ZW",
@@ -1265,128 +1265,130 @@
   ],
   "trends": {
     "KR": {
-      "sell": 3.3,
-      "buy": 17.9,
-      "flee": 2.9,
-      "updated": "2026-12-15"
+      "sell": 3.0,
+      "buy": 22.1,
+      "updated": "2026-12-16"
     },
     "JP": {
       "bank": 14.4,
       "updated": "2026-12-15"
     },
     "IN": {
-      "buy": 16.3,
-      "flee": 1.7,
-      "bank": 6.7,
-      "updated": "2026-12-15"
+      "buy": 16.0,
+      "bank": 15.4,
+      "updated": "2026-12-16"
     },
     "VN": {
       "sell": 52.9,
-      "buy": 18.5,
-      "flee": 29.7,
-      "bank": 64.1,
-      "updated": "2026-12-15"
+      "buy": 17.3,
+      "flee": 29.4,
+      "bank": 65.9,
+      "updated": "2026-12-16"
     },
     "ID": {
-      "sell": 50.3,
-      "buy": 29.0,
-      "flee": 4.1,
-      "bank": 32.9,
-      "updated": "2026-12-15"
+      "sell": 49.8,
+      "buy": 30.6,
+      "flee": 4.8,
+      "bank": 37.5,
+      "updated": "2026-12-16"
     },
     "PK": {
-      "sell": 1.5,
-      "buy": 12.5,
-      "updated": "2026-12-15"
+      "sell": 2.0,
+      "buy": 4.9,
+      "bank": 2.1,
+      "updated": "2026-12-16"
     },
     "TR": {
       "sell": 2.4,
-      "buy": 19.2,
-      "flee": 19.6,
-      "bank": 8.8,
-      "updated": "2026-12-15"
+      "buy": 19.0,
+      "flee": 23.7,
+      "bank": 7.1,
+      "updated": "2026-12-16"
     },
     "IR": {
-      "sell": 36.6,
-      "buy": 29.9,
-      "flee": 27.2,
-      "bank": 3.3,
-      "updated": "2026-12-15"
+      "sell": 35.0,
+      "buy": 30.2,
+      "flee": 34.8,
+      "bank": 3.1,
+      "updated": "2026-12-16"
     },
     "EG": {
-      "sell": 26.2,
-      "buy": 18.0,
-      "flee": 18.5,
-      "updated": "2026-12-15"
+      "sell": 28.5,
+      "buy": 17.9,
+      "flee": 19.0,
+      "bank": 1.1,
+      "updated": "2026-12-16"
     },
     "LB": {
-      "sell": 0.5,
-      "flee": 1.1,
-      "bank": 6.3,
-      "updated": "2026-12-15"
+      "sell": 1.5,
+      "buy": 1.1,
+      "flee": 2.3,
+      "bank": 8.6,
+      "updated": "2026-12-16"
     },
     "NG": {
       "sell": 1.0,
-      "buy": 26.3,
-      "flee": 0.5,
-      "bank": 27.1,
-      "updated": "2026-12-15"
+      "buy": 26.5,
+      "flee": 1.0,
+      "bank": 29.6,
+      "updated": "2026-12-16"
     },
     "GH": {
-      "sell": 1.9,
-      "buy": 1.1,
-      "updated": "2026-12-15"
+      "sell": 2.4,
+      "buy": 1.2,
+      "updated": "2026-12-16"
     },
     "ZA": {
-      "sell": 7.8,
-      "buy": 5.0,
+      "sell": 8.9,
+      "buy": 5.8,
       "flee": 0.7,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     "KE": {
-      "sell": 1.1,
-      "updated": "2026-12-15"
+      "sell": 1.2,
+      "buy": 1.1,
+      "updated": "2026-12-16"
     },
     "UA": {
-      "sell": 33.5,
       "buy": 12.7,
-      "flee": 1.0,
-      "bank": 13.4,
-      "updated": "2026-12-15"
+      "flee": 0.7,
+      "bank": 10.8,
+      "updated": "2026-12-16"
     },
     "RU": {
-      "sell": 19.6,
-      "buy": 38.4,
-      "flee": 2.6,
-      "bank": 6.4,
-      "updated": "2026-12-15"
+      "sell": 22.4,
+      "buy": 31.7,
+      "flee": 2.9,
+      "bank": 4.3,
+      "updated": "2026-12-16"
     },
     "AR": {
-      "sell": 2.7,
-      "buy": 11.7,
-      "flee": 2.1,
-      "bank": 17.4,
-      "updated": "2026-12-15"
+      "sell": 2.2,
+      "buy": 12.0,
+      "flee": 2.2,
+      "bank": 16.2,
+      "updated": "2026-12-16"
     },
     "VE": {
-      "sell": 1.2,
-      "buy": 7.5,
-      "flee": 1.5,
-      "bank": 2.2,
-      "updated": "2026-12-15"
+      "sell": 2.0,
+      "buy": 7.6,
+      "flee": 0.5,
+      "bank": 2.1,
+      "updated": "2026-12-16"
     },
     "BR": {
-      "sell": 20.1,
-      "buy": 38.2,
-      "flee": 2.4,
-      "bank": 27.4,
-      "updated": "2026-12-15"
+      "sell": 17.2,
+      "buy": 39.4,
+      "flee": 2.9,
+      "bank": 28.6,
+      "updated": "2026-12-16"
     },
     "CO": {
-      "sell": 5.8,
-      "buy": 11.4,
+      "sell": 3.3,
+      "buy": 9.5,
       "flee": 1.1,
-      "updated": "2026-12-15"
+      "bank": 1.9,
+      "updated": "2026-12-16"
     }
   },
   "bizjet_cache": {
@@ -208116,73 +208118,98 @@
     "a935c9": "C310",
     "ac3b36": "C172",
     "a0a0b3": "UNKNOWN",
-    "a8f19c": "BE36"
+    "a8f19c": "BE36",
+    "e4a784": "UNKNOWN",
+    "c81b2b": "UNKNOWN",
+    "a2cb93": "UNKNOWN",
+    "71ffbd": "UNKNOWN",
+    "4bb035": "UNKNOWN",
+    "05a020": "DHC6",
+    "c829b6": "UNKNOWN",
+    "4bb9e1": "UNKNOWN",
+    "07c0ad": "UNKNOWN",
+    "a21a4b": "BE23",
+    "aa9e1a": "PA30",
+    "ad9581": "C180",
+    "c80124": "UNKNOWN",
+    "c00d82": "YALE",
+    "ae5895": "B52",
+    "a3bd92": "C340",
+    "86935e": "UNKNOWN",
+    "e75253": "UNKNOWN",
+    "7c7a80": "TOBA",
+    "a72c3f": "UNKNOWN"
   },
   "bizjet": {
     "US": {
-      "count": 897,
+      "count": 435,
       "index": 100,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     "CA": {
-      "count": 38,
-      "index": 4,
-      "updated": "2026-12-15"
-    },
-    "AR": {
-      "count": 4,
-      "index": 0,
-      "updated": "2026-12-15"
-    },
-    "AU": {
-      "count": 10,
-      "index": 1,
-      "updated": "2026-12-15"
+      "count": 20,
+      "index": 5,
+      "updated": "2026-12-16"
     },
     "MX": {
-      "count": 9,
+      "count": 3,
       "index": 1,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
+    },
+    "MA": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-16"
     },
     "BR": {
-      "count": 6,
-      "index": 1,
-      "updated": "2026-12-15"
-    },
-    "CN": {
       "count": 2,
       "index": 0,
-      "updated": "2026-12-15"
-    },
-    "DE": {
-      "count": 2,
-      "index": 0,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     "GB": {
-      "count": 1,
-      "index": 0,
-      "updated": "2026-12-15"
+      "count": 3,
+      "index": 1,
+      "updated": "2026-12-16"
     },
-    "AT": {
-      "count": 1,
-      "index": 0,
-      "updated": "2026-12-15"
+    "AU": {
+      "count": 6,
+      "index": 1,
+      "updated": "2026-12-16"
     },
     "NZ": {
       "count": 1,
       "index": 0,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
-    "MT": {
-      "count": 3,
+    "FR": {
+      "count": 1,
       "index": 0,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
+    },
+    "JP": {
+      "count": 3,
+      "index": 1,
+      "updated": "2026-12-16"
     },
     "PT": {
       "count": 1,
       "index": 0,
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
+    },
+    "CN": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-16"
+    },
+    "TR": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-16"
+    },
+    "MT": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-16"
     }
   },
   "elite_exit": {
