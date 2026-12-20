@@ -15,8 +15,8 @@
     "last_real_time": "2026-12-20T20:24:53.586536",
     "last_trends_update": "2026-12-20",
     "last_bizjet_update": "2026-12-20",
-    "bizjet_total_flying": 1044,
-    "bizjet_cache_size": 207903,
+    "bizjet_total_flying": 1045,
+    "bizjet_cache_size": 207952,
     "last_elite_update": "2026-12-20"
   },
   "pp_rates": [
@@ -209294,27 +209294,61 @@
     "aa40a9": "C182",
     "aac6b1": "PA30",
     "a1e5c3": "FDCT",
-    "aab489": "UNKNOWN"
+    "aab489": "UNKNOWN",
+    "a2cbbc": "UNKNOWN",
+    "72c122": "UNKNOWN",
+    "48d1a4": "UNKNOWN",
+    "a4a311": "PA32",
+    "a4fea1": "C182",
+    "a0e495": "UNKNOWN",
+    "80819f": "UNKNOWN",
+    "a26d1e": "CH7A",
+    "a38cdb": "F900",
+    "a39979": "C182",
+    "a4d079": "BE36",
+    "a9e5df": "C82T",
+    "a99725": "S22T",
+    "a50104": "C421",
+    "7c4f17": "T206",
+    "c05864": "B06",
+    "abcd88": "UNKNOWN",
+    "c06834": "C152",
+    "a89a82": "C175",
+    "adf442": "SR22",
+    "a69b4c": "P28A",
+    "a915b3": "M20P",
+    "a94c37": "RV12",
+    "32fe2f": "UNKNOWN",
+    "a5cbeb": "UNKNOWN",
+    "7c38bd": "P28B",
+    "446222": "UNKNOWN",
+    "0acbc5": "UNKNOWN",
+    "e495e9": "C208",
+    "4b3855": "UNKNOWN",
+    "ade38a": "UNKNOWN",
+    "a1b5d9": "C77R",
+    "a87196": "A320",
+    "a6d59a": "R44",
+    "a431f3": "UNKNOWN",
+    "a84a72": "UNKNOWN",
+    "a4dce3": "COL4",
+    "aa6011": "G550",
+    "aa7447": "SR22",
+    "a00aca": "M20P",
+    "a56452": "P28A",
+    "a9cec1": "UNKNOWN",
+    "a31644": "M20P",
+    "a05179": "UNKNOWN",
+    "a6744b": "LJ55",
+    "aa6409": "PA32",
+    "a48f81": "LJ35",
+    "4b17f2": "UNKNOWN",
+    "a4cbdc": "UNKNOWN"
   },
   "bizjet": {
     "US": {
-      "count": 942,
+      "count": 966,
       "index": 100,
-      "updated": "2026-12-20"
-    },
-    "AT": {
-      "count": 2,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
-    "ZA": {
-      "count": 5,
-      "index": 1,
-      "updated": "2026-12-20"
-    },
-    "ES": {
-      "count": 1,
-      "index": 0,
       "updated": "2026-12-20"
     },
     "CA": {
@@ -209323,16 +209357,26 @@
       "updated": "2026-12-20"
     },
     "FR": {
-      "count": 3,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
-    "AR": {
       "count": 2,
       "index": 0,
       "updated": "2026-12-20"
     },
-    "PE": {
+    "MX": {
+      "count": 8,
+      "index": 1,
+      "updated": "2026-12-20"
+    },
+    "AU": {
+      "count": 4,
+      "index": 0,
+      "updated": "2026-12-20"
+    },
+    "PT": {
+      "count": 4,
+      "index": 0,
+      "updated": "2026-12-20"
+    },
+    "TW": {
       "count": 1,
       "index": 0,
       "updated": "2026-12-20"
@@ -209342,64 +209386,34 @@
       "index": 1,
       "updated": "2026-12-20"
     },
-    "PT": {
-      "count": 7,
-      "index": 1,
-      "updated": "2026-12-20"
-    },
-    "LU": {
-      "count": 2,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
-    "SE": {
-      "count": 1,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
-    "DE": {
-      "count": 7,
-      "index": 1,
-      "updated": "2026-12-20"
-    },
-    "CO": {
-      "count": 1,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
     "GB": {
-      "count": 8,
+      "count": 7,
       "index": 1,
       "updated": "2026-12-20"
     },
-    "MX": {
-      "count": 5,
-      "index": 1,
+    "AT": {
+      "count": 1,
+      "index": 0,
+      "updated": "2026-12-20"
+    },
+    "GR": {
+      "count": 1,
+      "index": 0,
       "updated": "2026-12-20"
     },
     "PL": {
-      "count": 5,
-      "index": 1,
+      "count": 1,
+      "index": 0,
       "updated": "2026-12-20"
     },
-    "BE": {
+    "AR": {
       "count": 3,
       "index": 0,
       "updated": "2026-12-20"
     },
     "MT": {
-      "count": 5,
+      "count": 6,
       "index": 1,
-      "updated": "2026-12-20"
-    },
-    "IT": {
-      "count": 1,
-      "index": 0,
-      "updated": "2026-12-20"
-    },
-    "SA": {
-      "count": 2,
-      "index": 0,
       "updated": "2026-12-20"
     }
   },
