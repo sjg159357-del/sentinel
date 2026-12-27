@@ -17,7 +17,7 @@
     "last_bizjet_update": "2026-12-27",
     "bizjet_total_flying": 213,
     "bizjet_cache_size": 208749,
-    "last_elite_update": "2026-12-26"
+    "last_elite_update": "2026-12-27"
   },
   "pp_rates": [
     {
@@ -210273,46 +210273,73 @@
     "AR": {
       "score": 27,
       "trend_flee": 38,
-      "bizjet": 0,
-      "media": 32,
-      "spike": false,
-      "updated": "2026-12-26",
-      "alert": false
-    },
-    "AT": {
-      "score": 27,
-      "trend_flee": 38,
-      "bizjet": 0,
-      "media": 32,
-      "spike": false,
-      "updated": "2026-12-26",
-      "alert": false
-    },
-    "AU": {
-      "score": 27,
-      "trend_flee": 38,
-      "bizjet": 0,
-      "media": 32,
-      "spike": false,
-      "updated": "2026-12-26",
-      "alert": false
-    },
-    "BR": {
-      "score": 27,
-      "trend_flee": 38,
       "bizjet": 1,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "AT": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 6,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "AU": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 5,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "AZ": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 2,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "BE": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 3,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "BR": {
+      "score": 30,
+      "trend_flee": 38,
+      "bizjet": 12,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "CA": {
       "score": 28,
       "trend_flee": 38,
-      "bizjet": 4,
+      "bizjet": 3,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "CH": {
+      "score": 27,
+      "trend_flee": 38,
+      "bizjet": 1,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "CO": {
@@ -210321,16 +210348,16 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "DE": {
-      "score": 27,
+      "score": 34,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 26,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "EG": {
@@ -210339,16 +210366,34 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "ES": {
+      "score": 27,
+      "trend_flee": 38,
+      "bizjet": 1,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "FR": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 2,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "GB": {
-      "score": 27,
+      "score": 31,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 15,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "GH": {
@@ -210357,7 +210402,16 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "GR": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 2,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "ID": {
@@ -210366,7 +210420,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "IN": {
@@ -210375,7 +210429,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "IR": {
@@ -210384,16 +210438,25 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "IT": {
+      "score": 27,
+      "trend_flee": 38,
+      "bizjet": 1,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "JP": {
-      "score": 34,
+      "score": 28,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 3,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "KE": {
@@ -210402,7 +210465,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "KR": {
@@ -210411,7 +210474,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "LB": {
@@ -210420,16 +210483,25 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "LU": {
+      "score": 28,
+      "trend_flee": 38,
+      "bizjet": 6,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "MT": {
-      "score": 27,
+      "score": 30,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 13,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "MX": {
@@ -210438,7 +210510,7 @@
       "bizjet": 1,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "NG": {
@@ -210447,16 +210519,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
-      "alert": false
-    },
-    "NZ": {
-      "score": 27,
-      "trend_flee": 38,
-      "bizjet": 0,
-      "media": 32,
-      "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "PK": {
@@ -210465,25 +210528,25 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "PL": {
-      "score": 27,
+      "score": 28,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 3,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "PT": {
-      "score": 27,
+      "score": 34,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 29,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "RU": {
@@ -210492,16 +210555,34 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "SE": {
+      "score": 27,
+      "trend_flee": 38,
+      "bizjet": 1,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "TR": {
-      "score": 34,
+      "score": 28,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 2,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
+      "alert": false
+    },
+    "TW": {
+      "score": 27,
+      "trend_flee": 38,
+      "bizjet": 1,
+      "media": 32,
+      "spike": false,
+      "updated": "2026-12-27",
       "alert": false
     },
     "UA": {
@@ -210510,7 +210591,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "US": {
@@ -210519,7 +210600,7 @@
       "bizjet": 100,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "VE": {
@@ -210528,7 +210609,7 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "VN": {
@@ -210537,16 +210618,16 @@
       "bizjet": 0,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     },
     "ZA": {
-      "score": 34,
+      "score": 28,
       "trend_flee": 38,
-      "bizjet": 0,
+      "bizjet": 6,
       "media": 32,
       "spike": false,
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "alert": false
     }
   }
